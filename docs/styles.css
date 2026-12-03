@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
 
 body, .quarto-container, .page-columns, .content, #quarto-content, #quarto-margin-sidebar, .sidebar {
-  background-color: #0a44cc !important;
+  background-color: #2d3a24 !important;
   color: white !important;
   font-family: 'Nunito', sans-serif !important;
 }
@@ -26,7 +26,7 @@ h2 {
 }
 
 a {
-  color: #e0e0e0;
+  color: #e6eadf;
 }
 
 a:hover {
@@ -35,7 +35,7 @@ a:hover {
 
 .card {
   aspect-ratio: 4 / 5;
-  background-color: #0d52f6 !important;
+  background-color: #394a2e !important;
   color: white !important;
   border: 1px solid rgba(255, 255, 255, 0.2) !important;
 }
@@ -52,7 +52,7 @@ a:hover {
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(10, 68, 204, 0.85); /* Semi-transparent blue */
+  background-color: rgba(45, 58, 36, 0.85); /* Semi-transparent dark olive */
   opacity: 0;
   transition: opacity 0.3s ease-in-out;
   z-index: 1;
